@@ -1,0 +1,35 @@
+[
+    {
+        "id": "G002",
+        "fecha": "2026-01-20",
+        "mes": "2026-01",
+        "monto": 85000,
+        "tipo": "Fijo",
+        "categoria": "Alquiler",
+        "cuenta": "Vivienda",
+        "descripcion": "Pago mensual alquiler",
+        "timestamp": "2026-01-20T10:10:00"
+    },
+    {
+        "id": "G003",
+        "fecha": "2026-01-15",
+        "mes": "2026-01",
+        "monto": 1000.0,
+        "tipo": "Fijo",
+        "categoria": "Alquiler",
+        "cuenta": "Vivienda",
+        "descripcion": "2da parte del alquiler",
+        "timestamp": "2026-01-31T10:05:27.942960"
+    },
+    {
+        "id": "G004",
+        "fecha": "2026-05-08",
+        "mes": "2026-05",
+        "monto": 10000.0,
+        "tipo": "Variable",
+        "categoria": "Ocio",
+        "cuenta": "Corte de pelo",
+        "descripcion": ".",
+        "timestamp": "2026-01-31T10:57:48.385991"
+    }
+]

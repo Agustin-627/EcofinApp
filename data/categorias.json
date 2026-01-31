@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Alquiler",
+    "tipo": "Fijo",
+    "descripcion": "Pago mensual de vivienda"
+  },
+  {
+    "nombre": "Servicios",
+    "tipo": "Fijo",
+    "descripcion": "Luz, agua, gas, internet"
+  },
+  {
+    "nombre": "Comida",
+    "tipo": "Variable",
+    "descripcion": "Supermercado y alimentos"
+  },
+  {
+    "nombre": "Transporte",
+    "tipo": "Variable",
+    "descripcion": "Viajes, combustible y transporte público"
+  },
+  {
+    "nombre": "Salud",
+    "tipo": "Variable",
+    "descripcion": "Medicamentos y consultas médicas"
+  },
+  {
+    "nombre": "Ocio",
+    "tipo": "Variable",
+    "descripcion": "Entretenimiento y salidas"
+  }
+]

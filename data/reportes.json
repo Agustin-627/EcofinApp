@@ -1,0 +1,88 @@
+[
+    {
+        "mes": "2026-01",
+        "fecha_generacion": "2026-01-31",
+        "cantidad_gastos": 2,
+        "total_gastado": 86000.0,
+        "ranking_top": [
+            {
+                "id": "G002",
+                "fecha": "2026-01-20",
+                "mes": "2026-01",
+                "monto": 85000,
+                "tipo": "Fijo",
+                "categoria": "Alquiler",
+                "cuenta": "Vivienda",
+                "descripcion": "Pago mensual alquiler",
+                "timestamp": "2026-01-20T10:10:00"
+            },
+            {
+                "id": "G003",
+                "fecha": "2026-01-15",
+                "mes": "2026-01",
+                "monto": 1000.0,
+                "tipo": "Fijo",
+                "categoria": "Alquiler",
+                "cuenta": "Vivienda",
+                "descripcion": "2da parte del alquiler",
+                "timestamp": "2026-01-31T10:05:27.942960"
+            }
+        ],
+        "dia_mayor_gasto": "2026-01-20",
+        "categoria_top": "Alquiler",
+        "presupuesto_vs_gasto": null,
+        "recomendacion": "No hay presupuesto definido para este mes.",
+        "resumen_completo": {
+            "mes": "2026-01",
+            "total_gastado": 86000.0,
+            "cantidad_gastos": 2,
+            "ranking_top": [
+                {
+                    "id": "G002",
+                    "fecha": "2026-01-20",
+                    "mes": "2026-01",
+                    "monto": 85000,
+                    "tipo": "Fijo",
+                    "categoria": "Alquiler",
+                    "cuenta": "Vivienda",
+                    "descripcion": "Pago mensual alquiler",
+                    "timestamp": "2026-01-20T10:10:00"
+                },
+                {
+                    "id": "G003",
+                    "fecha": "2026-01-15",
+                    "mes": "2026-01",
+                    "monto": 1000.0,
+                    "tipo": "Fijo",
+                    "categoria": "Alquiler",
+                    "cuenta": "Vivienda",
+                    "descripcion": "2da parte del alquiler",
+                    "timestamp": "2026-01-31T10:05:27.942960"
+                }
+            ],
+            "dia_mayor_gasto": "2026-01-20",
+            "categoria_top": "Alquiler",
+            "estado_presupuesto": null
+        }
+    },
+    {
+        "mes": "2026-02",
+        "fecha_generacion": "2026-01-31",
+        "cantidad_gastos": 0,
+        "total_gastado": 0,
+        "ranking_top": [],
+        "dia_mayor_gasto": null,
+        "categoria_top": null,
+        "presupuesto_vs_gasto": null,
+        "recomendacion": "No hay presupuesto definido para este mes.",
+        "resumen_completo": {
+            "mes": "2026-02",
+            "total_gastado": 0,
+            "cantidad_gastos": 0,
+            "ranking_top": [],
+            "dia_mayor_gasto": null,
+            "categoria_top": null,
+            "estado_presupuesto": null
+        }
+    }
+]
