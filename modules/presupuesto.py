@@ -8,19 +8,13 @@ from config import (
 from modules.data_manager import leer_json, guardar_json
 from modules.gastos import total_gastado_mes
 
-
-# ===============================
 # UTILIDADES INTERNAS
-# ===============================
 
 def obtener_mes_actual():
     """Devuelve el mes actual en formato YYYY-MM."""
     return datetime.now().strftime(FORMATO_MES)
 
-
-# ===============================
 # CRUD DE PRESUPUESTOS
-# ===============================
 
 def obtener_presupuestos():
     """Devuelve todos los presupuestos guardados."""
@@ -62,9 +56,7 @@ def eliminar_presupuesto(mes):
     return True
 
 
-# ===============================
 # ANÁLISIS PRESUPUESTARIO
-# ===============================
 
 def comparar_presupuesto_vs_gasto(mes):
     """
@@ -112,9 +104,7 @@ def comparar_meses(mes_actual, mes_anterior):
     }
 
 
-# ===============================
 # RESÚMENES AUTOMÁTICOS
-# ===============================
 
 def resumen_presupuesto_mes(mes):
     """
@@ -137,9 +127,7 @@ def resumen_presupuesto_mes(mes):
     }
 
 
-# ===============================
-# INSIGHTS AUTOMÁTICOS
-# ===============================
+# TENDENCIA AUTOMÁTICOS
 
 def generar_recomendacion_mes(mes):
     """
@@ -162,9 +150,7 @@ def generar_recomendacion_mes(mes):
         return "Atención: superaste el presupuesto mensual. Considera reducir gastos."
 
 
-# ===============================
-# HISTORIAL & LISTADOS
-# ===============================
+# HISTORIAL y LISTADOS
 
 def listar_meses_con_presupuesto():
     """Devuelve una lista ordenada de meses con presupuesto."""

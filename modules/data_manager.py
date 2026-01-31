@@ -10,9 +10,7 @@ from config import (
     MES_ACTUAL
 )
 
-# ------------------------------
 # Funciones genéricas de manejo JSON
-# ------------------------------
 
 def leer_json(ruta):
     """Lee un archivo JSON y devuelve su contenido."""
@@ -26,9 +24,7 @@ def guardar_json(ruta, datos):
     with open(ruta, "w", encoding="utf-8") as archivo:
         json.dump(datos, archivo, indent=4, ensure_ascii=False)
 
-# ------------------------------
 # Inicialización de archivos
-# ------------------------------
 
 def inicializar_archivos():
     """Crea la carpeta data y los archivos JSON con plantillas iniciales si no existen."""
@@ -51,9 +47,7 @@ def inicializar_archivos():
         if not os.path.exists(ruta):
             guardar_json(ruta, estructura)
 
-# ------------------------------
-# Función de actualización genérica
-# ------------------------------
+# Función de actualización
 
 def actualizar_json(ruta, clave=None, valor=None, modo="dict"):
     """
